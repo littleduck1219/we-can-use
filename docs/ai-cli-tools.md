@@ -39,6 +39,7 @@ Tools for running a fleet of coding agents side by side, each in its own isolate
 - **[Conductor](https://conductor.build)** — Free Mac app running parallel Claude Code/Codex/Cursor agents in isolated workspaces, with Linear integration.
 - **[claude-squad](https://github.com/smtg-ai/claude-squad)** — TUI managing multiple AI agents (Claude Code, Codex, ...) in parallel isolated workspaces.
 - **[AionUi](https://github.com/iOfficeAI/AionUi)** (31k★) — Free, local, open-source 24/7 cowork GUI for OpenClaw, Claude Code, Codex, Gemini CLI, and 20+ more CLI agents.
+- **[Orkas](https://github.com/Orkas-AI/Orkas)** — Open-source desktop workspace that coordinates coding agents including Claude Code, Codex, and OpenCode within local projects.
 - **[multica](https://github.com/multica-ai/multica)** (44k★) — Open-source managed agents platform: turn coding agents into teammates — assign tasks, track progress.
 - **[Symphony](https://github.com/openai/symphony)** (26k★) — OpenAI's tool turning project work into isolated, autonomous implementation runs: manage work instead of supervising it.
 
