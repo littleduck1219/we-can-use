@@ -19,7 +19,7 @@ Skills, plugins, subagents, hooks, and marketplaces — for Claude Code, Codex, 
 ### 🔌 [MCP](docs/mcp.md) — [full list: 3,700+](catalog/mcp-servers.md)
 
 MCP servers, directories & registries, and curated lists.
-→ GitHub MCP · Playwright MCP · Context7 · Smithery · PulseMCP
+→ GitHub MCP · Playwright MCP · Context7 · Smithery · PulseMCP · [Worklittle Jobs MCP](docs/mcp.md#search--web)
 
 ### ⌨️ [AI CLI Tools & Editors](docs/ai-cli-tools.md)
 
