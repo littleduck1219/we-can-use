@@ -103,6 +103,7 @@ MCP 서버, 이를 인덱싱하는 디렉토리·레지스트리, 그리고 큐�
 - **[Serena](https://github.com/oraios/serena)** — LSP 기반 심볼 수준 코드 검색·편집으로 코딩 에이전트를 강화.
 - **[ElevenLabs MCP](https://github.com/elevenlabs/elevenlabs-mcp)** — 공식: TTS, 보이스 클로닝, 전사 등 오디오 AI 연결.
 - **[MarkItDown MCP](https://github.com/microsoft/markitdown)** — Microsoft: PDF·오피스 문서를 LLM 친화적 Markdown으로 변환.
+- **[Health Vietnam MCP](https://github.com/healthvietnam/healthvietnam.com)** — 무인증 원격 Streamable HTTP MCP(`healthvietnam.com/mcp`), 5개 SKILL.md 모듈, 16개 무료 WHO 아시아·태평양 임상 계산기 및 15개 언어 건강 가이드 제공.
 
 ---
 
