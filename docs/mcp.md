@@ -105,6 +105,7 @@ MCP servers, the directories & registries that index them, and curated lists.
 - **[Serena](https://github.com/oraios/serena)** — Supercharges coding agents with LSP-based symbol-level code search and editing.
 - **[ElevenLabs MCP](https://github.com/elevenlabs/elevenlabs-mcp)** — Official: text-to-speech, voice cloning, transcription.
 - **[MarkItDown MCP](https://github.com/microsoft/markitdown)** — Microsoft: converts PDFs and Office docs to LLM-friendly Markdown.
+- **[Health Vietnam MCP](https://github.com/healthvietnam/healthvietnam.com)** — Zero-auth remote Streamable HTTP MCP (`healthvietnam.com/mcp`) with 5 SKILL.md modules, 16 free WHO Asia-Pacific clinical calculators, and 15-language medical guides.
 
 ---
 
