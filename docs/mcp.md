@@ -60,6 +60,7 @@ MCP servers, the directories & registries that index them, and curated lists.
 - **[Exa MCP](https://github.com/exa-labs/exa-mcp-server)** — Official server from Exa, the semantic search engine built for AI agents.
 - **[Tavily MCP](https://github.com/tavily-ai/tavily-mcp)** — LLM-optimized search API: real-time search, extraction, crawling.
 - **[Perplexity MCP](https://github.com/ppl-ai/modelcontextprotocol)** — Real-time web research via the Perplexity Sonar API.
+- **[Worklittle Jobs MCP](https://github.com/worklittle/jobs-mcp)** — Search job postings and sign in to save jobs and apply.
 
 ## Design & Frontend
 
