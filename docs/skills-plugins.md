@@ -26,6 +26,7 @@ Skills, plugins, subagents, hooks, and the marketplaces that distribute them. Sk
 - **[humanizer](https://github.com/blader/humanizer)** (34k★) — Removes signs of AI-generated writing from text.
 - **[scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)** (33k★) — Turns any agent into an AI scientist; used by 170,000+ scientists.
 - **[marketingskills](https://github.com/coreyhaines31/marketingskills)** (43k★) — Marketing skills: CRO, copywriting, SEO, analytics, growth engineering.
+- **[Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer)**: MIT-licensed Claude Code skills for SEO audits, structured data, content localization, and link checks.
 - **[awesome-agent-skills (VoltAgent)](https://github.com/VoltAgent/awesome-agent-skills)** (30k★) — 1,000+ agent skills from official teams and the community, cross-tool compatible.
 - **[awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills)** — Curated list of hand-picked Claude Skills, resources, and tools.
 - **[superpowers](https://github.com/obra/superpowers)** — Agent development methodology plugin built on composable skills: TDD, brainstorming, debugging.
