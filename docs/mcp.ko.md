@@ -59,6 +59,7 @@ MCP 서버, 이를 인덱싱하는 디렉토리·레지스트리, 그리고 큐�
 - **[Exa MCP](https://github.com/exa-labs/exa-mcp-server)** — AI 에이전트용 시맨틱 검색 엔진 Exa의 공식 서버.
 - **[Tavily MCP](https://github.com/tavily-ai/tavily-mcp)** — LLM 최적화 검색 API: 실시간 검색·추출·크롤링.
 - **[Perplexity MCP](https://github.com/ppl-ai/modelcontextprotocol)** — Perplexity Sonar API 기반 실시간 웹 리서치.
+- **[Worklittle Jobs MCP](https://github.com/worklittle/jobs-mcp)** — 채용 공고 검색과 로그인 후 공고 저장 및 지원.
 
 ## 디자인 & 프런트엔드
 
