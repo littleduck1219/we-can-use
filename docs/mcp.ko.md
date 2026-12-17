@@ -102,6 +102,7 @@ MCP 서버, 이를 인덱싱하는 디렉토리·레지스트리, 그리고 큐�
 
 - **[Serena](https://github.com/oraios/serena)** — LSP 기반 심볼 수준 코드 검색·편집으로 코딩 에이전트를 강화.
 - **[ElevenLabs MCP](https://github.com/elevenlabs/elevenlabs-mcp)** — 공식: TTS, 보이스 클로닝, 전사 등 오디오 AI 연결.
+- **[Magic Hour MCP](https://magichour.ai/mcp)** — 공식 호스팅 서버(`https://mcp.magichour.ai/`, OAuth 2.1 / API 키): AI 영상·이미지·립싱크·오디오 생성 및 편집 API 연결([GitHub](https://github.com/magichourhq/magic-hour-mcp)).
 - **[MarkItDown MCP](https://github.com/microsoft/markitdown)** — Microsoft: PDF·오피스 문서를 LLM 친화적 Markdown으로 변환.
 
 ---

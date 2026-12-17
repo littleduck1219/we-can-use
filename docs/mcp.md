@@ -104,6 +104,7 @@ MCP servers, the directories & registries that index them, and curated lists.
 
 - **[Serena](https://github.com/oraios/serena)** — Supercharges coding agents with LSP-based symbol-level code search and editing.
 - **[ElevenLabs MCP](https://github.com/elevenlabs/elevenlabs-mcp)** — Official: text-to-speech, voice cloning, transcription.
+- **[Magic Hour MCP](https://magichour.ai/mcp)** — Official hosted server (`https://mcp.magichour.ai/`, OAuth 2.1 / API key): generate and edit AI video, images, lip sync, and audio via the Magic Hour API ([GitHub](https://github.com/magichourhq/magic-hour-mcp)).
 - **[MarkItDown MCP](https://github.com/microsoft/markitdown)** — Microsoft: converts PDFs and Office docs to LLM-friendly Markdown.
 
 ---
