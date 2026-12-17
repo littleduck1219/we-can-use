@@ -19,7 +19,7 @@ GitHub에서 스타가 급등 중인 화제작.
 ### 🔌 [MCP](docs/mcp.ko.md) — [전체 목록: 3,700+](catalog/mcp-servers.md)
 
 MCP 서버, 디렉토리·레지스트리, 큐레이션 리스트.
-→ GitHub MCP · Playwright MCP · Context7 · Smithery · PulseMCP
+→ GitHub MCP · Playwright MCP · Context7 · Smithery · PulseMCP · [Worklittle Jobs MCP](docs/mcp.ko.md#검색--웹)
 
 ### ⌨️ [AI CLI 도구 & 에디터](docs/ai-cli-tools.ko.md)
 
