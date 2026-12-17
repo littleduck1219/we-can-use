@@ -39,6 +39,7 @@ Claude Code 외의 AI 코딩 CLI 에이전트, AI 에디터·IDE, 그리고 각 
 - **[Conductor](https://conductor.build)** — Claude Code/Codex/Cursor 에이전트를 격리 작업공간에서 병렬 실행하는 무료 맥 앱. Linear 연동.
 - **[claude-squad](https://github.com/smtg-ai/claude-squad)** — 여러 AI 에이전트(Claude Code, Codex 등)를 격리 작업공간에서 병렬 관리하는 TUI.
 - **[AionUi](https://github.com/iOfficeAI/AionUi)** (31k★) — OpenClaw, Claude Code, Codex, Gemini CLI 등 20+ CLI 에이전트용 무료 로컬 오픈소스 24/7 협업 GUI.
+- **[Orkas](https://github.com/Orkas-AI/Orkas)** — 로컬 프로젝트 안에서 Claude Code, Codex, OpenCode 등의 코딩 에이전트를 조율하는 오픈소스 데스크톱 작업 공간.
 - **[multica](https://github.com/multica-ai/multica)** (44k★) — 코딩 에이전트를 실제 팀원처럼 다루는 오픈소스 관리형 에이전트 플랫폼: 태스크 할당·진행 추적.
 - **[Symphony](https://github.com/openai/symphony)** (26k★) — 프로젝트 작업을 격리된 자율 구현 런으로 바꾸는 OpenAI 도구: 감독 대신 관리.
 
