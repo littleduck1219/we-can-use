@@ -102,6 +102,7 @@ MCP 서버, 이를 인덱싱하는 디렉토리·레지스트리, 그리고 큐�
 
 - **[Serena](https://github.com/oraios/serena)** — LSP 기반 심볼 수준 코드 검색·편집으로 코딩 에이전트를 강화.
 - **[ElevenLabs MCP](https://github.com/elevenlabs/elevenlabs-mcp)** — 공식: TTS, 보이스 클로닝, 전사 등 오디오 AI 연결.
+- **[FishMCP](https://github.com/AceDataCloud/FishMCP)** — 사용량에 따라 과금되는 Fish API로 텍스트를 음성으로 변환하고 여러 작업의 상태와 결과를 한 번에 조회.
 - **[MarkItDown MCP](https://github.com/microsoft/markitdown)** — Microsoft: PDF·오피스 문서를 LLM 친화적 Markdown으로 변환.
 
 ---

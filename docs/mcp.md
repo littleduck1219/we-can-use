@@ -104,6 +104,7 @@ MCP servers, the directories & registries that index them, and curated lists.
 
 - **[Serena](https://github.com/oraios/serena)** — Supercharges coding agents with LSP-based symbol-level code search and editing.
 - **[ElevenLabs MCP](https://github.com/elevenlabs/elevenlabs-mcp)** — Official: text-to-speech, voice cloning, transcription.
+- **[FishMCP](https://github.com/AceDataCloud/FishMCP)** — Turns text into speech and retrieves the status and results of multiple tasks in one call through the metered Fish API.
 - **[MarkItDown MCP](https://github.com/microsoft/markitdown)** — Microsoft: converts PDFs and Office docs to LLM-friendly Markdown.
 
 ---
