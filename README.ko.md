@@ -19,7 +19,7 @@ GitHub에서 스타가 급등 중인 화제작.
 ### 🔌 [MCP](docs/mcp.ko.md) — [전체 목록: 3,700+](catalog/mcp-servers.md)
 
 MCP 서버, 디렉토리·레지스트리, 큐레이션 리스트.
-→ GitHub MCP · Playwright MCP · Context7 · Smithery · PulseMCP · [Worklittle Jobs MCP](docs/mcp.ko.md#검색--웹)
+→ GitHub MCP · Playwright MCP · Context7 · Smithery · PulseMCP
 
 ### ⌨️ [AI CLI 도구 & 에디터](docs/ai-cli-tools.ko.md)
 
@@ -45,6 +45,24 @@ vibe coding 플랫폼과 오픈 모델을 로컬에서 돌리는 도구.
 
 awesome 리스트, 탐색 사이트, 프롬프트 리소스, 벤치마크.
 → awesome-ai-agents · There's An AI For That · LMArena · SWE-bench
+
+---
+
+## 등재 제안 도구
+
+외부에서 등재를 제안한 도구를 별도로 소개하며, 운영자 추천이나 순위를 뜻하지 않습니다.
+
+- **[SandBase Harness MCP](https://github.com/sandbaseai/sandbase-harness)** — 영속 세션, 샌드박스 실행, 아티팩트, 감사 로그와 리플레이를 제공하는 로컬 우선·셀프호스팅 에이전트 런타임 브리지. 격리는 선택한 백엔드와 배포 구성에 따라 달라집니다.
+- **[RunAPI MCP](https://github.com/runapi-ai/mcp)** — 모델을 둘러보고 이미지, 동영상, 음악, 음성 등 다양한 모델 API 작업을 실행합니다.
+- **[Screenpipe](https://github.com/screenpipe/screenpipe/tree/main/packages/screenpipe-mcp)** — 로컬에서 캡처한 화면 텍스트와 오디오 전사문을 MCP로 검색해 과거 작업을 찾아보고 회의록과 업무 요약을 작성할 수 있습니다. Screenpipe Commercial License에 따라 소스 코드를 열람할 수 있습니다.
+- **[Kite MCP](https://kite.new/docs/mcp)** — 공식 호스팅 서버(`https://kite.new/api/mcp`, OAuth): 에이전트가 팀과 공유하는 Kite 디자인 파일에 편집 가능한 레이어를 그리고, 프레임을 HTML·React·Tailwind로 복사.
+- **[Orkas](https://github.com/Orkas-AI/Orkas)** — 로컬 프로젝트 안에서 Claude Code, Codex, OpenCode 등의 코딩 에이전트를 조율하는 오픈소스 데스크톱 작업 공간.
+- **[Worklittle Jobs MCP](https://github.com/worklittle/jobs-mcp)** — 채용 공고 검색과 로그인 후 공고 저장 및 지원.
+- **[Statsnet MCP](https://github.com/statsnethq/statsnet-mcp)** — 기업 등록 정보, 임원, 법원 사건, 재무 공시 등 기업 관련 기록을 조회합니다.
+- **[Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer)** — 웹사이트 SEO 점검, 구조화 데이터, 콘텐츠 현지화, 링크 확인을 위한 Claude Code 스킬입니다.
+- **[Health Vietnam MCP](https://github.com/healthvietnam/healthvietnam.com)** — 건강 정보를 검색하고 베트남의 보건의료 자료를 조회하는 읽기 전용 MCP 서버입니다.
+- **[Magic Hour MCP](https://magichour.ai/mcp)** — 에이전트에서 Magic Hour의 영상·이미지 생성, 립싱크, 오디오 도구 API를 사용할 수 있습니다.
+- **[FishMCP](https://github.com/AceDataCloud/FishMCP)** — 사용량에 따라 과금되는 Fish API로 음성을 합성하고 생성 작업을 일괄 조회합니다.
 
 ## 기여
 

@@ -19,7 +19,7 @@ Skills, plugins, subagents, hooks, and marketplaces — for Claude Code, Codex, 
 ### 🔌 [MCP](docs/mcp.md) — [full list: 3,700+](catalog/mcp-servers.md)
 
 MCP servers, directories & registries, and curated lists.
-→ GitHub MCP · Playwright MCP · Context7 · Smithery · PulseMCP · [Worklittle Jobs MCP](docs/mcp.md#search--web)
+→ GitHub MCP · Playwright MCP · Context7 · Smithery · PulseMCP
 
 ### ⌨️ [AI CLI Tools & Editors](docs/ai-cli-tools.md)
 
@@ -45,6 +45,24 @@ Official courses, guides & blogs, communities, and Korean resources.
 
 Awesome lists, discovery sites, prompt resources, and benchmarks.
 → awesome-ai-agents · There's An AI For That · LMArena · SWE-bench
+
+---
+
+## Submitted Tools
+
+This section lists tools proposed for inclusion by external contributors, without maintainer endorsement or ranking.
+
+- **[SandBase Harness MCP](https://github.com/sandbaseai/sandbase-harness)** — Local-first, self-hosted agent runtime bridge for durable sessions, sandboxed execution, artifacts, audit, and replay. Isolation depends on the selected backend and deployment configuration.
+- **[RunAPI MCP](https://github.com/runapi-ai/mcp)** — Browse models and run image, video, music, speech, and other model API jobs.
+- **[Screenpipe](https://github.com/screenpipe/screenpipe/tree/main/packages/screenpipe-mcp)** — Search locally captured screen text and audio transcripts through MCP for recall, meeting notes, and work summaries. Source is available under the Screenpipe Commercial License.
+- **[Kite MCP](https://kite.new/docs/mcp)** — Official hosted server (`https://kite.new/api/mcp`, OAuth): agents draw editable layers in a shared Kite design file and copy frames as HTML, React or Tailwind.
+- **[Orkas](https://github.com/Orkas-AI/Orkas)** — Open-source desktop workspace that coordinates coding agents including Claude Code, Codex, and OpenCode within local projects.
+- **[Worklittle Jobs MCP](https://github.com/worklittle/jobs-mcp)** — Search job postings and sign in to save jobs and apply.
+- **[Statsnet MCP](https://github.com/statsnethq/statsnet-mcp)** — Look up company records such as registrations, executives, court cases, and financial filings.
+- **[Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer)** — Claude Code skills for website SEO audits, structured data, content localization, and link checks.
+- **[Health Vietnam MCP](https://github.com/healthvietnam/healthvietnam.com)** — Read-only MCP server for searching health information and looking up Vietnam healthcare resources.
+- **[Magic Hour MCP](https://magichour.ai/mcp)** — Connects agents to Magic Hour’s API for video and image generation, lip sync, and audio tools.
+- **[FishMCP](https://github.com/AceDataCloud/FishMCP)** — Synthesizes speech and looks up generation tasks in batches through the metered Fish API.
 
 ## Contributing
 

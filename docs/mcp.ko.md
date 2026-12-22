@@ -59,7 +59,6 @@ MCP 서버, 이를 인덱싱하는 디렉토리·레지스트리, 그리고 큐�
 - **[Exa MCP](https://github.com/exa-labs/exa-mcp-server)** — AI 에이전트용 시맨틱 검색 엔진 Exa의 공식 서버.
 - **[Tavily MCP](https://github.com/tavily-ai/tavily-mcp)** — LLM 최적화 검색 API: 실시간 검색·추출·크롤링.
 - **[Perplexity MCP](https://github.com/ppl-ai/modelcontextprotocol)** — Perplexity Sonar API 기반 실시간 웹 리서치.
-- **[Worklittle Jobs MCP](https://github.com/worklittle/jobs-mcp)** — 채용 공고 검색과 로그인 후 공고 저장 및 지원.
 
 ## 디자인 & 프런트엔드
 
@@ -68,7 +67,6 @@ MCP 서버, 이를 인덱싱하는 디렉토리·레지스트리, 그리고 큐�
 - **[shadcn MCP](https://ui.shadcn.com/docs/registry/mcp)** — 공식: shadcn/ui 레지스트리 컴포넌트 검색·설치.
 - **[Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp)** — Google 공식: 실행 중인 브라우저 디버깅·프로파일링·자동화.
 - **[Magic MCP (21st.dev)](https://github.com/21st-dev/magic-mcp)** — 자연어 설명으로 모던 UI 컴포넌트 생성.
-- **[Kite MCP](https://kite.new/docs/mcp)** — 공식 호스팅 서버(`https://kite.new/api/mcp`, OAuth): 에이전트가 팀과 공유하는 Kite 디자인 파일에 편집 가능한 레이어를 그리고, 프레임을 HTML·React·Tailwind로 복사.
 
 ## 데이터베이스 & 백엔드
 
@@ -96,7 +94,6 @@ MCP 서버, 이를 인덱싱하는 디렉토리·레지스트리, 그리고 큐�
 - **[Grafana MCP](https://github.com/grafana/mcp-grafana)** — 공식: 대시보드·데이터소스 조회와 Prometheus/Loki 쿼리.
 - **[Azure MCP](https://github.com/Azure/azure-mcp)** — Microsoft 공식: Azure 리소스 관리와 주요 서비스 운영.
 - **[Vercel MCP](https://vercel.com/docs/mcp/vercel-mcp)** — 공식: Vercel 프로젝트·배포·로그 관리.
-- **[SandBase Harness MCP](https://github.com/sandbaseai/sandbase-harness)** — 영속 세션, 샌드박스 실행, 아티팩트, 감사 로그와 리플레이를 제공하는 로컬 우선·셀프호스팅 에이전트 런타임 브리지. 격리는 선택한 백엔드와 배포 구성에 따라 달라집니다.
 
 ## 기타 주요 서버
 

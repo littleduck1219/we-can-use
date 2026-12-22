@@ -41,7 +41,6 @@ MCP servers, the directories & registries that index them, and curated lists.
 
 - **[GitHub MCP Server](https://github.com/github/github-mcp-server)** — GitHub official: repositories, issues, and PRs.
 - **[Playwright MCP](https://github.com/microsoft/playwright-mcp)** — Microsoft official: Playwright-based browser automation.
-- **[RunAPI MCP](https://github.com/runapi-ai/mcp)** — Browse models and run image, video, music, speech, and other model API jobs.
 - **[Context7](https://github.com/upstash/context7)** — Injects up-to-date library docs and code examples into LLMs (Upstash).
 - **[Filesystem MCP Server](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem)** — Official reference: read, write, and search local files.
 - **[Notion MCP Server](https://github.com/makenotion/notion-mcp-server)** — Notion official: Notion API integration.
@@ -60,7 +59,6 @@ MCP servers, the directories & registries that index them, and curated lists.
 - **[Exa MCP](https://github.com/exa-labs/exa-mcp-server)** — Official server from Exa, the semantic search engine built for AI agents.
 - **[Tavily MCP](https://github.com/tavily-ai/tavily-mcp)** — LLM-optimized search API: real-time search, extraction, crawling.
 - **[Perplexity MCP](https://github.com/ppl-ai/modelcontextprotocol)** — Real-time web research via the Perplexity Sonar API.
-- **[Worklittle Jobs MCP](https://github.com/worklittle/jobs-mcp)** — Search job postings and sign in to save jobs and apply.
 
 ## Design & Frontend
 
@@ -69,7 +67,6 @@ MCP servers, the directories & registries that index them, and curated lists.
 - **[shadcn MCP](https://ui.shadcn.com/docs/registry/mcp)** — Official: search and install components from the shadcn/ui registry.
 - **[Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp)** — Google official: debug, profile, and automate a running browser.
 - **[Magic MCP (21st.dev)](https://github.com/21st-dev/magic-mcp)** — Generates modern UI components from natural language.
-- **[Kite MCP](https://kite.new/docs/mcp)** — Official hosted server (`https://kite.new/api/mcp`, OAuth): agents draw editable layers in a shared Kite design file and copy frames as HTML, React or Tailwind.
 
 ## Database & Backend
 
@@ -84,7 +81,6 @@ MCP servers, the directories & registries that index them, and curated lists.
 
 ## Communication & Productivity
 
-- **[Screenpipe](https://github.com/screenpipe/screenpipe/tree/main/packages/screenpipe-mcp)** — Search locally captured screen text and audio transcripts through MCP for recall, meeting notes, and work summaries; source-available under the Screenpipe Commercial License.
 - **[Slack MCP Server](https://github.com/korotovsky/slack-mcp-server)** — Most popular Slack server: DMs, threads, history, message sending.
 - **[Linear MCP](https://linear.app/docs/mcp)** — Official remote server for Linear issues and projects.
 - **[Sentry MCP](https://github.com/getsentry/sentry-mcp)** — Official: query Sentry errors with AI root cause analysis (Seer).
@@ -98,7 +94,6 @@ MCP servers, the directories & registries that index them, and curated lists.
 - **[Grafana MCP](https://github.com/grafana/mcp-grafana)** — Official: dashboards, datasources, and Prometheus/Loki queries.
 - **[Azure MCP](https://github.com/Azure/azure-mcp)** — Microsoft official: manage Azure resources and key services.
 - **[Vercel MCP](https://vercel.com/docs/mcp/vercel-mcp)** — Official remote server for Vercel projects, deployments, logs.
-- **[SandBase Harness MCP](https://github.com/sandbaseai/sandbase-harness)** — Local-first, self-hosted agent runtime bridge for durable sessions, sandboxed execution, artifacts, audit, and replay; isolation depends on the selected backend and deployment configuration.
 
 ## Other Notable Servers
 
