@@ -19,7 +19,7 @@ Skills, plugins, subagents, hooks, and marketplaces — for Claude Code, Codex, 
 ### 🔌 [MCP](docs/mcp.md) — [full list: 3,700+](catalog/mcp-servers.md)
 
 MCP servers, directories & registries, and curated lists.
-→ GitHub MCP · Playwright MCP · Context7 · Smithery · PulseMCP · [Worklittle Jobs MCP](docs/mcp.md#search--web)
+→ GitHub MCP · Playwright MCP · Context7 · Smithery · PulseMCP
 
 ### ⌨️ [AI CLI Tools & Editors](docs/ai-cli-tools.md)
 
@@ -45,6 +45,19 @@ Official courses, guides & blogs, communities, and Korean resources.
 
 Awesome lists, discovery sites, prompt resources, and benchmarks.
 → awesome-ai-agents · There's An AI For That · LMArena · SWE-bench
+
+---
+
+## Recommended Products
+
+These hand-picked products are listed in no particular order.
+
+- **[SandBase Harness MCP](https://github.com/sandbaseai/sandbase-harness)** — Local-first, self-hosted agent runtime bridge for durable sessions, sandboxed execution, artifacts, audit, and replay. Isolation depends on the selected backend and deployment configuration.
+- **[RunAPI MCP](https://github.com/runapi-ai/mcp)** — Browse models and run image, video, music, speech, and other model API jobs.
+- **[Screenpipe](https://github.com/screenpipe/screenpipe/tree/main/packages/screenpipe-mcp)** — Search locally captured screen text and audio transcripts through MCP for recall, meeting notes, and work summaries. Source is available under the Screenpipe Commercial License.
+- **[Kite MCP](https://kite.new/docs/mcp)** — Official hosted server (`https://kite.new/api/mcp`, OAuth): agents draw editable layers in a shared Kite design file and copy frames as HTML, React or Tailwind.
+- **[Orkas](https://github.com/Orkas-AI/Orkas)** — Open-source desktop workspace that coordinates coding agents including Claude Code, Codex, and OpenCode within local projects.
+- **[Worklittle Jobs MCP](https://github.com/worklittle/jobs-mcp)** — Search job postings and sign in to save jobs and apply.
 
 ## Contributing
 

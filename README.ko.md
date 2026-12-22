@@ -19,7 +19,7 @@ GitHub에서 스타가 급등 중인 화제작.
 ### 🔌 [MCP](docs/mcp.ko.md) — [전체 목록: 3,700+](catalog/mcp-servers.md)
 
 MCP 서버, 디렉토리·레지스트리, 큐레이션 리스트.
-→ GitHub MCP · Playwright MCP · Context7 · Smithery · PulseMCP · [Worklittle Jobs MCP](docs/mcp.ko.md#검색--웹)
+→ GitHub MCP · Playwright MCP · Context7 · Smithery · PulseMCP
 
 ### ⌨️ [AI CLI 도구 & 에디터](docs/ai-cli-tools.ko.md)
 
@@ -45,6 +45,19 @@ vibe coding 플랫폼과 오픈 모델을 로컬에서 돌리는 도구.
 
 awesome 리스트, 탐색 사이트, 프롬프트 리소스, 벤치마크.
 → awesome-ai-agents · There's An AI For That · LMArena · SWE-bench
+
+---
+
+## 추천 제품
+
+직접 선별한 제품을 순위 없이 소개합니다.
+
+- **[SandBase Harness MCP](https://github.com/sandbaseai/sandbase-harness)** — 영속 세션, 샌드박스 실행, 아티팩트, 감사 로그와 리플레이를 제공하는 로컬 우선·셀프호스팅 에이전트 런타임 브리지. 격리는 선택한 백엔드와 배포 구성에 따라 달라집니다.
+- **[RunAPI MCP](https://github.com/runapi-ai/mcp)** — 모델을 둘러보고 이미지, 동영상, 음악, 음성 등 다양한 모델 API 작업을 실행합니다.
+- **[Screenpipe](https://github.com/screenpipe/screenpipe/tree/main/packages/screenpipe-mcp)** — 로컬에서 캡처한 화면 텍스트와 오디오 전사문을 MCP로 검색해 과거 작업을 찾아보고 회의록과 업무 요약을 작성할 수 있습니다. Screenpipe Commercial License에 따라 소스 코드를 열람할 수 있습니다.
+- **[Kite MCP](https://kite.new/docs/mcp)** — 공식 호스팅 서버(`https://kite.new/api/mcp`, OAuth): 에이전트가 팀과 공유하는 Kite 디자인 파일에 편집 가능한 레이어를 그리고, 프레임을 HTML·React·Tailwind로 복사.
+- **[Orkas](https://github.com/Orkas-AI/Orkas)** — 로컬 프로젝트 안에서 Claude Code, Codex, OpenCode 등의 코딩 에이전트를 조율하는 오픈소스 데스크톱 작업 공간.
+- **[Worklittle Jobs MCP](https://github.com/worklittle/jobs-mcp)** — 채용 공고 검색과 로그인 후 공고 저장 및 지원.
 
 ## 기여
 
