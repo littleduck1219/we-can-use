@@ -58,6 +58,11 @@ This section lists tools proposed for inclusion by external contributors, withou
 - **[Kite MCP](https://kite.new/docs/mcp)** — Official hosted server (`https://kite.new/api/mcp`, OAuth): agents draw editable layers in a shared Kite design file and copy frames as HTML, React or Tailwind.
 - **[Orkas](https://github.com/Orkas-AI/Orkas)** — Open-source desktop workspace that coordinates coding agents including Claude Code, Codex, and OpenCode within local projects.
 - **[Worklittle Jobs MCP](https://github.com/worklittle/jobs-mcp)** — Search job postings and sign in to save jobs and apply.
+- **[Statsnet MCP](https://github.com/statsnethq/statsnet-mcp)** — Look up company records such as registrations, executives, court cases, and financial filings.
+- **[Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer)** — Claude Code skills for website SEO audits, structured data, content localization, and link checks.
+- **[Health Vietnam MCP](https://github.com/healthvietnam/healthvietnam.com)** — Read-only MCP server for searching health information and looking up Vietnam healthcare resources.
+- **[Magic Hour MCP](https://magichour.ai/mcp)** — Connects agents to Magic Hour’s API for video and image generation, lip sync, and audio tools.
+- **[FishMCP](https://github.com/AceDataCloud/FishMCP)** — Synthesizes speech and looks up generation tasks in batches through the metered Fish API.
 
 ## Contributing
 
