@@ -48,9 +48,9 @@ Awesome lists, discovery sites, prompt resources, and benchmarks.
 
 ---
 
-## Recommended Products
+## Submitted Tools
 
-These hand-picked products are listed in no particular order.
+This section lists tools proposed for inclusion by external contributors, without maintainer endorsement or ranking.
 
 - **[SandBase Harness MCP](https://github.com/sandbaseai/sandbase-harness)** — Local-first, self-hosted agent runtime bridge for durable sessions, sandboxed execution, artifacts, audit, and replay. Isolation depends on the selected backend and deployment configuration.
 - **[RunAPI MCP](https://github.com/runapi-ai/mcp)** — Browse models and run image, video, music, speech, and other model API jobs.
