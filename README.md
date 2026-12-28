@@ -64,6 +64,8 @@ This section lists tools proposed for inclusion by external contributors, withou
 - **[Magic Hour MCP](https://magichour.ai/mcp)** — Connects agents to Magic Hour’s API for video and image generation, lip sync, and audio tools.
 - **[FishMCP](https://github.com/AceDataCloud/FishMCP)** — Synthesizes speech and looks up generation tasks in batches through the metered Fish API.
 
+- **[soloknuckle](https://github.com/z99wE/soloknuckle)** — Production-hygiene CLI with MCP server (`npx soloknuckle-mcp`): pre-flight checks, secret scanning, agent firewall and rollback for AI coding agents.
+
 ## Contributing
 
 PRs adding new links are welcome. Format: add a `- **[Original Name](url)** — one-line description.` bullet to the relevant section. Please only add links you have verified are live. `catalog/` is auto-generated and not a PR target.
