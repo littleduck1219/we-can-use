@@ -63,6 +63,7 @@ awesome 리스트, 탐색 사이트, 프롬프트 리소스, 벤치마크.
 - **[Health Vietnam MCP](https://github.com/healthvietnam/healthvietnam.com)** — 건강 정보를 검색하고 베트남의 보건의료 자료를 조회하는 읽기 전용 MCP 서버입니다.
 - **[Magic Hour MCP](https://magichour.ai/mcp)** — 에이전트에서 Magic Hour의 영상·이미지 생성, 립싱크, 오디오 도구 API를 사용할 수 있습니다.
 - **[FishMCP](https://github.com/AceDataCloud/FishMCP)** — 사용량에 따라 과금되는 Fish API로 음성을 합성하고 생성 작업을 일괄 조회합니다.
+- **[Zipline MCP](https://zipline.fast/docs/mcp)** — 공식 호스팅 서버(`https://zipline.fast/mcp`, OAuth): 에이전트가 Zipline 러너에서 실행된 GitHub Actions 작업을 조회하고, 로그를 읽고, 작업을 재실행하거나 취소하며, 비용을 확인합니다.
 
 ## 기여
 

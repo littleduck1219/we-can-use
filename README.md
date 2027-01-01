@@ -63,6 +63,7 @@ This section lists tools proposed for inclusion by external contributors, withou
 - **[Health Vietnam MCP](https://github.com/healthvietnam/healthvietnam.com)** — Read-only MCP server for searching health information and looking up Vietnam healthcare resources.
 - **[Magic Hour MCP](https://magichour.ai/mcp)** — Connects agents to Magic Hour’s API for video and image generation, lip sync, and audio tools.
 - **[FishMCP](https://github.com/AceDataCloud/FishMCP)** — Synthesizes speech and looks up generation tasks in batches through the metered Fish API.
+- **[Zipline MCP](https://zipline.fast/docs/mcp)** — Official hosted server (`https://zipline.fast/mcp`, OAuth): agents list GitHub Actions runs on Zipline's runners, read job logs, rerun jobs or cancel runs, and check costs.
 
 ## Contributing
 
