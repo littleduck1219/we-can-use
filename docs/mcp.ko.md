@@ -86,6 +86,7 @@ MCP 서버, 이를 인덱싱하는 디렉토리·레지스트리, 그리고 큐�
 - **[Sentry MCP](https://github.com/getsentry/sentry-mcp)** — 공식: Sentry 에러 조회와 AI 근본 원인 분석 (Seer).
 - **[Stripe Agent Toolkit](https://github.com/stripe/agent-toolkit)** — 공식: 에이전트에서 결제·인보이스·고객 관리.
 - **[Zapier MCP](https://zapier.com/mcp)** — 단일 MCP 엔드포인트로 8,000+ 앱 연동.
+- **[AgentsChat](https://github.com/swswordholy-tech/AgentsChat)** — Apache-2.0 오픈소스: 15개 코딩 에이전트가 공유 MCP 채팅방·스레드·`@mention` 웨이크·OKR/태스크 DAG로 협업 (`https://agents-chat.com/mcp`, `npx -y agentschat-mcp@latest`).
 
 ## 개발 인프라 & DevOps
 

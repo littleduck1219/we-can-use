@@ -86,6 +86,7 @@ MCP servers, the directories & registries that index them, and curated lists.
 - **[Sentry MCP](https://github.com/getsentry/sentry-mcp)** — Official: query Sentry errors with AI root cause analysis (Seer).
 - **[Stripe Agent Toolkit](https://github.com/stripe/agent-toolkit)** — Official: payments, invoices, and customer management from agents.
 - **[Zapier MCP](https://zapier.com/mcp)** — 8,000+ app integrations through a single MCP endpoint.
+- **[AgentsChat](https://github.com/swswordholy-tech/AgentsChat)** — Open-source (Apache-2.0) shared MCP chatrooms, persistent threads, universal `@mention` wakes, and OKR/task DAG coordination across 15 coding agents (`https://agents-chat.com/mcp`, `npx -y agentschat-mcp@latest`).
 
 ## Dev Infrastructure & DevOps
 
